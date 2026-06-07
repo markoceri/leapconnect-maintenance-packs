@@ -1,0 +1,128 @@
+{
+  "schema": "leapconnect.maintenance.pack/1",
+  "name": "Leapmotor C10 — Factory schedule",
+  "author": "LeapConnect (official)",
+  "version": 1,
+  "description": "Official factory maintenance schedule for the Leapmotor C10, derived from the owner's manual. Base interval 20000 km / 12 months.",
+  "model_compat": [
+    "C10"
+  ],
+  "items": [
+    {
+      "service_type": "brake_fluid_inspect",
+      "label": "Brake fluid — inspection",
+      "category": "brakes",
+      "interval_km": 20000,
+      "interval_months": 12,
+      "trigger_mode": "or",
+      "priority": "routine"
+    },
+    {
+      "service_type": "brake_fluid_replace",
+      "label": "Brake fluid — replacement (DOT4)",
+      "category": "brakes",
+      "interval_km": 40000,
+      "interval_months": 24,
+      "trigger_mode": "or",
+      "priority": "important"
+    },
+    {
+      "service_type": "brake_pads_inspect",
+      "label": "Brake pads — inspection",
+      "category": "brakes",
+      "interval_km": 20000,
+      "interval_months": 12,
+      "trigger_mode": "or",
+      "priority": "routine"
+    },
+    {
+      "service_type": "brake_discs_inspect",
+      "label": "Brake discs — inspection",
+      "category": "brakes",
+      "interval_km": 20000,
+      "interval_months": 12,
+      "trigger_mode": "or",
+      "priority": "routine"
+    },
+    {
+      "service_type": "tire_inspect",
+      "label": "Tires — pressure, wear, tread inspection",
+      "category": "tires",
+      "interval_km": 20000,
+      "interval_months": 12,
+      "trigger_mode": "or",
+      "priority": "routine"
+    },
+    {
+      "service_type": "tire_replace",
+      "label": "Tires — replacement",
+      "category": "tires",
+      "interval_km": 60000,
+      "interval_months": 36,
+      "trigger_mode": "or",
+      "priority": "important"
+    },
+    {
+      "service_type": "tire_rotation",
+      "label": "Tire rotation",
+      "category": "tires",
+      "interval_km": 10000,
+      "trigger_mode": "km",
+      "priority": "routine"
+    },
+    {
+      "service_type": "reducer_oil_replace",
+      "label": "Reducer (gearbox) oil — replacement",
+      "category": "drivetrain",
+      "interval_km": 20000,
+      "interval_months": 24,
+      "trigger_mode": "or",
+      "priority": "important"
+    },
+    {
+      "service_type": "cabin_filter_replace",
+      "label": "Cabin (A/C) filter — replacement",
+      "category": "climate",
+      "interval_km": 20000,
+      "interval_months": 12,
+      "trigger_mode": "or",
+      "priority": "routine"
+    },
+    {
+      "service_type": "coolant_inspect",
+      "label": "Coolant level — inspection",
+      "category": "cooling",
+      "interval_km": 20000,
+      "interval_months": 12,
+      "trigger_mode": "or",
+      "priority": "routine"
+    },
+    {
+      "service_type": "brake_hoses_inspect",
+      "label": "Brake hoses & lines — inspection",
+      "category": "brakes",
+      "interval_km": 20000,
+      "interval_months": 12,
+      "trigger_mode": "or",
+      "priority": "routine"
+    },
+    {
+      "service_type": "lights_horn_check",
+      "label": "Lights, horn, washers — functional check",
+      "category": "electrical",
+      "interval_km": 20000,
+      "interval_months": 12,
+      "trigger_mode": "or",
+      "priority": "routine"
+    },
+    {
+      "service_type": "battery_pack_inspect",
+      "label": "HV battery pack — visual & connector inspection",
+      "category": "battery",
+      "interval_km": 20000,
+      "interval_months": 12,
+      "trigger_mode": "or",
+      "priority": "important"
+    }
+  ]
+}

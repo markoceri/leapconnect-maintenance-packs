@@ -1,0 +1,40 @@
+{
+  "schema": "leapconnect.maintenance.pack/1",
+  "name": "Common consumables",
+  "author": "markoceri",
+  "version": 1,
+  "description": "Model-agnostic consumables and checks that aren't itemised in the factory schedule (the manuals fold these into generic 20,000 km functional checks). Categories follow the LeapConnect catalog convention.",
+  "model_compat": ["T03", "B10", "C10"],
+  "items": [
+    {
+      "service_type": "wiper_blades_replace",
+      "label": "Wiper blades — replacement",
+      "category": "exterior",
+      "interval_km": null,
+      "interval_months": 12,
+      "trigger_mode": "time",
+      "priority": "routine",
+      "notes": "The manuals inspect wipers every 20,000 km; this schedules a yearly replacement instead. Replace sooner if smearing/chattering."
+    },
+    {
+      "service_type": "washer_fluid_topup",
+      "label": "Washer fluid — top up",
+      "category": "exterior",
+      "interval_km": null,
+      "interval_months": 6,
+      "trigger_mode": "time",
+      "priority": "routine",
+      "notes": "Not in the factory schedule — a practical seasonal reminder."
+    },
+    {
+      "service_type": "aux_battery_12v_check",
+      "label": "12V auxiliary battery — health check",
+      "category": "electrical",
+      "interval_km": null,
+      "interval_months": 12,
+      "trigger_mode": "time",
+      "priority": "important",
+      "notes": "Not separately itemised in the manuals; EVs are sensitive to a weak 12V aux battery, so test it yearly."
+    }
+  ]
+}

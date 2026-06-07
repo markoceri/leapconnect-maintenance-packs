@@ -1,0 +1,40 @@
+{
+  "schema": "leapconnect.maintenance.pack/1",
+  "name": "T03 — City use",
+  "author": "markoceri",
+  "version": 1,
+  "description": "Tighter intervals for the Leapmotor T03 driven mostly in stop-and-go city traffic. Service identifiers, labels and categories match the LeapConnect factory catalog so importing updates the matching plan items.",
+  "model_compat": ["T03"],
+  "items": [
+    {
+      "service_type": "cabin_filter_clean",
+      "label": "Cabin (A/C) filter — cleaning",
+      "category": "climate",
+      "interval_km": 8000,
+      "interval_months": 6,
+      "trigger_mode": "or",
+      "priority": "routine",
+      "notes": "City air clogs the filter faster; shortened from the standard 10,000 km."
+    },
+    {
+      "service_type": "brake_pads_inspect",
+      "label": "Brake pads — inspection (replace if friction <3 mm)",
+      "category": "brakes",
+      "interval_km": 15000,
+      "interval_months": 12,
+      "trigger_mode": "or",
+      "priority": "routine",
+      "notes": "Frequent city braking accelerates pad wear (standard 20,000 km)."
+    },
+    {
+      "service_type": "tire_rotation",
+      "label": "Tire rotation + wheel nut torque check",
+      "category": "tires",
+      "interval_km": 8000,
+      "interval_months": null,
+      "trigger_mode": "km",
+      "priority": "routine",
+      "notes": "Shortened from the standard 10,000 km."
+    }
+  ]
+}

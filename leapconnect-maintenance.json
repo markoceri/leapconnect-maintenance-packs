@@ -1,0 +1,49 @@
+{
+  "name": "LeapConnect Community Maintenance Packs",
+  "author": "markoceri",
+  "description": "Official factory schedules and community-maintained service-interval packs for Leapmotor vehicles, importable into LeapConnect.",
+  "packs": [
+    {
+      "slug": "official-t03",
+      "file": "packs/official-t03.json",
+      "name": "Leapmotor T03 — Factory schedule",
+      "model_compat": ["T03"]
+    },
+    {
+      "slug": "official-b10",
+      "file": "packs/official-b10.json",
+      "name": "Leapmotor B10 — Factory schedule",
+      "model_compat": ["B10"]
+    },
+    {
+      "slug": "official-c10",
+      "file": "packs/official-c10.json",
+      "name": "Leapmotor C10 — Factory schedule",
+      "model_compat": ["C10"]
+    },
+    {
+      "slug": "official-c10_reev",
+      "file": "packs/official-c10_reev.json",
+      "name": "Leapmotor C10 REEV — Factory schedule",
+      "model_compat": ["C10_REEV"]
+    },
+    {
+      "slug": "c10-severe-use",
+      "file": "packs/c10-severe-use.json",
+      "name": "C10 — Severe use",
+      "model_compat": ["C10"]
+    },
+    {
+      "slug": "t03-city-use",
+      "file": "packs/t03-city-use.json",
+      "name": "T03 — City use",
+      "model_compat": ["T03"]
+    },
+    {
+      "slug": "common-consumables",
+      "file": "packs/common-consumables.json",
+      "name": "Common consumables",
+      "model_compat": ["T03", "B10", "C10"]
+    }
+  ]
+}
