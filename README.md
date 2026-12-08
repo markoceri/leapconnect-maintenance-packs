@@ -36,6 +36,7 @@ packs/
 | **Leapmotor B10 — Factory schedule** | `official-b10` | B10 | Official schedule from the owner's manual. Base interval 20 000 km / 12 months. |
 | **Leapmotor C10 — Factory schedule** | `official-c10` | C10 | Official schedule from the owner's manual. Base interval 20 000 km / 12 months. |
 | **Leapmotor C10 REEV — Factory schedule** | `official-c10_reev` | C10_REEV | Official schedule from the owner's manual. Base interval 20 000 km / 12 months. |
+| **Leapmotor B10 REEV — Factory schedule** | `official-b10_reev` | B10_REEV | B10 factory schedule plus range-extender engine items inferred from the C10 REEV (same 1.5L generator); engine intervals not yet confirmed against the B10 REEV manual. |
 | **C10 — Severe use** | `c10-severe-use` | C10 | Shorter intervals for severe use (frequent short trips, dusty/mountain roads, towing, heavy loads). |
 | **T03 — City use** | `t03-city-use` | T03 | Tighter intervals for predominantly city driving (stop-and-go traffic). |
 | **Common consumables** | `common-consumables` | T03, B10, C10 | Model-agnostic consumables and checks not covered by the official schedules. |
@@ -95,8 +96,8 @@ file in the `packs/` directory.
 | `priority` | | `routine` (default), `important`, or `urgent`. |
 | `notes` | | Optional free text. |
 
-`model_compat` is a list of model keys (`T03`, `B10`, `C10`, `C10_REEV`). Matching is
-loose on the base model — `C10` also matches `C10_REEV`. Omit it to apply to any vehicle.
+`model_compat` is a list of model keys (`T03`, `B10`, `B10_REEV`, `C10`, `C10_REEV`). Matching is
+loose on the base model — `C10` also matches `C10_REEV` (and `B10` matches `B10_REEV`). Omit it to apply to any vehicle.
 
 ## Contributing
 

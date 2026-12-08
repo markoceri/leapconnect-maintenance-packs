@@ -28,6 +28,12 @@
       "model_compat": ["C10_REEV"]
     },
     {
+      "slug": "official-b10_reev",
+      "file": "packs/official-b10_reev.json",
+      "name": "Leapmotor B10 REEV — Factory schedule",
+      "model_compat": ["B10_REEV"]
+    },
+    {
       "slug": "c10-severe-use",
       "file": "packs/c10-severe-use.json",
       "name": "C10 — Severe use",
